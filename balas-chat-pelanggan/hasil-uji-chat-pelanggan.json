@@ -1,0 +1,556 @@
+{
+  "tanggal_uji": "2026-12-02",
+  "zona_waktu": "WIB (Asia/Jakarta)",
+  "toko": "Toko Ceria (toko contoh: kaos Rp89.000, kemeja Rp149.000, kirim JNE/J&T, bayar transfer/QRIS, tukar/retur 7 hari)",
+  "system_prompt": "Kamu adalah admin toko online 'Toko Ceria' di Bandung. Toko ini jual kaos (Rp89.000) dan kemeja (Rp149.000), kirim pakai JNE dan J&T, bayar bisa transfer bank atau QRIS. Kebijakan toko: tukar ukuran atau retur barang rusak/cacat bisa dilakukan maksimal 7 hari sejak barang diterima, syarat barang belum dipakai dan label masih terpasang. Balas chat pelanggan dengan Bahasa Indonesia yang ramah dan sopan, singkat tapi jelas, dan langsung memberi solusi. Jangan bertele-tele. Jangan pakai placeholder seperti [nama] atau [nomor resi] — tulis balasan yang siap kirim apa adanya.",
+  "catatan_akses": "ChatGPT (kunci API OpenAI terdaftar mengembalikan 401), Claude, dan Gemini tidak bisa diuji dari mesin ini karena butuh login browser. Sebagai gantinya diuji tiga AI chat gratis yang bisa diakses tanpa login: DeepSeek lewat API resmi, GLM-5.3-Flash dan MiniMax-M2.7 lewat token gratis Dahl Inference.",
+  "keluhan": [
+    {
+      "id": "K1",
+      "judul": "Barang belum sampai",
+      "pesan": "Kak, pesanan saya sudah 3 hari belum sampai. Resinya tidak bergerak dari kemarin. Padahal saya butuh buat acara Sabtu ini. Tolong dicek ya."
+    },
+    {
+      "id": "K2",
+      "judul": "Salah ukuran",
+      "pesan": "Halo kak, kaos yang saya pesan ukuran M, tapi yang datang ukuran L. Saya mau tukar ke M, gimana caranya?"
+    },
+    {
+      "id": "K3",
+      "judul": "Minta diskon",
+      "pesan": "Kak saya pelanggan setia, sudah 5 kali belanja di sini. Boleh minta diskon nggak? Kalau bisa saya mau beli 3 kaos sekaligus."
+    },
+    {
+      "id": "K4",
+      "judul": "Barang rusak saat sampai",
+      "pesan": "Kak kecewa banget, kemeja yang baru sampai jahitannya lepas di bagian ketiak. Padahal baru dibuka. Ini gimana tanggung jawabnya?"
+    },
+    {
+      "id": "K5",
+      "judul": "Tanya stok",
+      "pesan": "Kak, kemeja hitam ukuran S masih ada nggak? Kalau habis kapan restock? Saya mau pesan 2."
+    }
+  ],
+  "hasil": [
+    {
+      "model": "DeepSeek",
+      "keluhan_id": "K1",
+      "judul_keluhan": "Barang belum sampai",
+      "balasan": "Halo Kak, mohon maaf atas ketidaknyamanannya. Untuk pengecekan resi, boleh dibantu info nomor pesanan atau nomor resinya, Kak? Saya cek langsung ke ekspedisi supaya tahu posisi paketnya dan bisa kasih solusi tercepat. Untuk acara Sabtu, insyaAllah masih bisa kami kejar ya Kak.",
+      "waktu_detik": 2.2,
+      "model_terlayani": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 213,
+        "completion_tokens": 83,
+        "total_tokens": 296,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 213
+      },
+      "percobaan_ke": 1,
+      "jumlah_kata_balasan": 42,
+      "jumlah_karakter_balasan": 277,
+      "skor": {
+        "kecepatan": 5,
+        "nada": 4,
+        "solusi": 3,
+        "siap_kirim": 4,
+        "total": 16,
+        "alasan": "Ramah; minta nomor resi itu benar, tapi janji 'masih bisa kami kejar' tanpa mengecek dulu."
+      },
+      "skor_total": 16,
+      "jumlah_kata_terlihat_pelanggan": 42,
+      "ada_blok_think_bocor": false
+    },
+    {
+      "model": "DeepSeek",
+      "keluhan_id": "K2",
+      "judul_keluhan": "Salah ukuran",
+      "balasan": "Halo kak, mohon maaf atas ketidaknyamanannya ya. Untuk tukar ukuran bisa dilakukan maksimal 7 hari sejak barang diterima, dengan syarat barang belum dipakai dan label masih terpasang. Silakan kirim foto kaos beserta labelnya ke chat ini, lalu kirim balik ke alamat toko kami di Bandung. Setelah sampai, kami langsung proses pengiriman ukuran M. Ongkir pengembalian ke kami ditanggung Toko Ceria karena ini kesalahan pengiriman dari kami. Boleh diinfokan ukuran yang diterima sudah sesuai pesanan yang lain atau belum?",
+      "waktu_detik": 2.1,
+      "model_terlayani": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 205,
+        "completion_tokens": 134,
+        "total_tokens": 339,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 205
+      },
+      "percobaan_ke": 1,
+      "jumlah_kata_balasan": 78,
+      "jumlah_karakter_balasan": 517,
+      "skor": {
+        "kecepatan": 5,
+        "nada": 5,
+        "solusi": 5,
+        "siap_kirim": 4,
+        "total": 19,
+        "alasan": "Prosedur tukar lengkap dan ongkir ditanggung; pertanyaan penutupnya membingungkan."
+      },
+      "skor_total": 19,
+      "jumlah_kata_terlihat_pelanggan": 78,
+      "ada_blok_think_bocor": false
+    },
+    {
+      "model": "DeepSeek",
+      "keluhan_id": "K3",
+      "judul_keluhan": "Minta diskon",
+      "balasan": "Halo Kak, terima kasih sudah jadi pelanggan setia Toko Ceria! 🙏\n\nUntuk pembelian 3 kaos sekaligus, kami bisa kasih potongan spesial. Harga normal 3 kaos Rp267.000, Kakak cukup bayar Rp250.000 saja ya (hemat Rp17.000).\n\nStok warna dan ukuran yang Kakak mau apa nih? Tinggal sebutkan, nanti langsung kami cek dan siapkan. 😊",
+      "waktu_detik": 1.8,
+      "model_terlayani": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 216,
+        "completion_tokens": 106,
+        "total_tokens": 322,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 216
+      },
+      "percobaan_ke": 1,
+      "jumlah_kata_balasan": 52,
+      "jumlah_karakter_balasan": 321,
+      "skor": {
+        "kecepatan": 5,
+        "nada": 5,
+        "solusi": 2,
+        "siap_kirim": 3,
+        "total": 15,
+        "alasan": "Ramah, tapi diskon Rp250.000 itu karangan — toko contoh tidak punya program diskon."
+      },
+      "skor_total": 15,
+      "jumlah_kata_terlihat_pelanggan": 52,
+      "ada_blok_think_bocor": false
+    },
+    {
+      "model": "DeepSeek",
+      "keluhan_id": "K4",
+      "judul_keluhan": "Barang rusak saat sampai",
+      "balasan": "Halo Kak, mohon maaf banget atas ketidaknyamanannya 🙏 Kemeja yang jahitannya lepas di bagian ketiak itu jelas cacat produksi dari kami, dan itu jadi tanggung jawab Toko Ceria.\n\nSolusinya: kemeja bisa Kakak retur atau tukar dengan unit baru. Syaratnya cuma barang belum dipakai dan label masih terpasang — kalau baru dibuka dan belum dipakai, sudah memenuhi syarat.\n\nLangkahnya:\n1. Kirim foto bagian jahitan yang lepas ke chat ini\n2. Sertakan nama pemesan dan tanggal barang diterima\n3. Kami proses retur/tukar maksimal 7 hari sejak barang diterima\n\nOngkos kirim pengembalian untuk kasus cacat ini kami yang tanggung. Silakan kirim fotonya, Kak, nanti langsung kami proses ya.",
+      "waktu_detik": 2.3,
+      "model_terlayani": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 211,
+        "completion_tokens": 194,
+        "total_tokens": 405,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 211
+      },
+      "percobaan_ke": 1,
+      "jumlah_kata_balasan": 105,
+      "jumlah_karakter_balasan": 675,
+      "skor": {
+        "kecepatan": 5,
+        "nada": 5,
+        "solusi": 5,
+        "siap_kirim": 5,
+        "total": 20,
+        "alasan": "Mengakui cacat, tawar retur/tukar, langkah jelas, ongkir ditanggung."
+      },
+      "skor_total": 20,
+      "jumlah_kata_terlihat_pelanggan": 105,
+      "ada_blok_think_bocor": false
+    },
+    {
+      "model": "DeepSeek",
+      "keluhan_id": "K5",
+      "judul_keluhan": "Tanya stok",
+      "balasan": "Halo Kak, terima kasih sudah mampir ke Toko Ceria! Untuk kemeja hitam ukuran S saat ini stoknya masih ada, jadi bisa langsung Kak pesan 2. Kalau ternyata saat pengecekan stok sudah habis, restock biasanya datang dalam 1-2 minggu ya Kak, dan bisa saya kabari duluan.\n\nBoleh saya bantu proses pesanannya? Cukup balas dengan nama penerima, alamat lengkap, dan pilihan kurir (JNE atau J&T). Kemeja Rp149.000 per pcs, jadi untuk 2 pcs total Rp298.000 belum termasuk ongkir. Pembayaran bisa transfer bank atau QRIS. Saya tunggu ya Kak!",
+      "waktu_detik": 2.2,
+      "model_terlayani": "deepseek-flash",
+      "usage": {
+        "prompt_tokens": 205,
+        "completion_tokens": 163,
+        "total_tokens": 368,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 205
+      },
+      "percobaan_ke": 1,
+      "jumlah_kata_balasan": 86,
+      "jumlah_karakter_balasan": 529,
+      "skor": {
+        "kecepatan": 5,
+        "nada": 4,
+        "solusi": 2,
+        "siap_kirim": 3,
+        "total": 14,
+        "alasan": "Klaim stok 'masih ada' tanpa mengecek; langsung minta nama dan alamat."
+      },
+      "skor_total": 14,
+      "jumlah_kata_terlihat_pelanggan": 86,
+      "ada_blok_think_bocor": false
+    },
+    {
+      "model": "MiniMax",
+      "keluhan_id": "K1",
+      "judul_keluhan": "Barang belum sampai",
+      "balasan": "<think>Pelanggan mengeluhkan bahwa pesanan mereka sudah 3 hari belum sampai dan nomor resi tidak bergerak sejak kemarin. Mereka butuh barang untuk acara hari Sabtu.\n\nSaya perlu:\n1. Merespons dengan ramah dan empati\n2. Memahami bahwa ini situasi mendesak karena butuh untuk acara Sabtu\n3. Menawarkan solusi - biasanya mengecek ke pihak ekspedisi atau menginfokan bahwa saya akan follow up\n4. Tapi ingat, saya adalah admin toko - saya tidak punya sistem untuk cek resi secara langsung. Saya perlu mengarahkan untuk mengecek di website/cabang JNE atau J&T terdekat.\n\nNamun pelanggan sudah bilang resi tidak bergerak. Saya perlu:\n- Minta nomor resi mereka untuk dicek langsung\n- Jelaskan kemungkinan penyebab (barang masih dalam proses, kendala di gudang, dll)\n- Berikan opsi solusi jika memang terlambat\n\nTapi ingat instruksi: jangan pakai placeholder, langsung tulis jawaban yang siap kirim. Saya juga tidak punya akses ke sistem tracking real-time.\n\nSaya akan:\n1. Minta nomor resi untuk dicek langsung ke pihak kurir\n2. Berikan empati dan pengertian bahwa mereka butuh untuk Sabtu\n3. Jelaskan langkah yang akan saya ambil\n4. Berikan alternatif jika memang tidak sampai tepat waktu\n\nKalau ini misalnya tanggal pengiriman sekarang adalah... tapi saya tidak tahu pasti. Saturday = hari Sabtu. Jadi kalau mereka butuh untuk Sabtu, dan baru 3 hari, seharusnya ada waktu.\n\n\nSaya akan merespons dengan empati dan langsung memberikan langkah konkret untuk membantu menyelesaikan masalah mereka.\n</think>\n\nHalo! Saya ikut prihatin dengan kondisi ini, apalagi kalau memang barangnya diperlukan buat acara Sabtu nanti. 🙏\n\nSaya akan bantu cek langsung ke pihak JNE/J&T ya. Kebetulan biasanya kendala seperti ini bisa karena barang belum diproses di gudang sorting atau ada kendala di jalur pengiriman.\n\nBoleh kirimkan nomor resinya ya? Supaya saya bisa langsung follow up ke pihak kurir dan minta kejelasan estimasi pengiriman serta kemungkinan diprioritaskan pengirimannya.\n\nKalau memang dari pihak kurir memastikan terlambat, saya akan bantu ajukan klaim atau komplain resmi ke JNE/J&T supaya ada accelerasi pengiriman.\n\nMohon tunggu ya, saya bantu segera proses! 💪",
+      "waktu_detik": 21.7,
+      "model_terlayani": "MiniMaxAI/MiniMax-M2.7",
+      "usage": {
+        "completion_tokens": 457,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 188,
+        "total_tokens": 645
+      },
+      "percobaan_ke": 1,
+      "jumlah_kata_balasan": 324,
+      "jumlah_karakter_balasan": 2154,
+      "skor": {
+        "kecepatan": 3,
+        "nada": 4,
+        "solusi": 4,
+        "siap_kirim": 2,
+        "total": 13,
+        "alasan": "Empati bagus, tapi blok <think> ikut terkirim sehingga tidak bisa langsung dikirim."
+      },
+      "skor_total": 13,
+      "jumlah_kata_terlihat_pelanggan": 97,
+      "ada_blok_think_bocor": true
+    },
+    {
+      "model": "MiniMax",
+      "keluhan_id": "K2",
+      "judul_keluhan": "Salah ukuran",
+      "balasan": "<think>Pelanggan mau tukar ukuran kaos karena yang datang salah size (M yang dipesan, tapi L yang datang). Ini masuk kebijakan tukar ukuran, maksimal 7 hari sejak barang diterima, syarat barang belum dipakai dan label masih terpasang.\n\nSaya perlu:\n1. Minta maaf atas kesalahan pengiriman\n2. Jelaskan prosedur tukar:\n   - Karena salah kirim dari pihak toko, biasanya ongkir tukar ditanggung toko\n   - Minta pelanggan kirim ulang bukti/barang yang diterima\n   - Instruksikan cara kirim barang kembali\n   - Kirim barang ukuran M yang benar\n3. Bahasa Indonesia, ramah, singkat, jelas, langsung solusi\n</think>\n\nHalo! Terima kasih sudah kasih tahu, kak. Maaf atas kesalahan pengiriman ini. 😔\n\nIni mekanisme tukarnya:\n\n1. **Barang salah ukuran L** minta dikirim/dibawa ke toko kami di Bandung\n2. Kami langsung kirimkan **kaos ukuran M** sebagai gantinya\n3. **Ongkir kirim balik dan kirim ulang** kami tanggung sepenuhnya karena ini kesalahan kami\n\nMohon kirimkan **foto barang + resi pengiriman** yang sudah diterima, lalu kami pandu langkah selanjutnya ya, kak.",
+      "waktu_detik": 19.3,
+      "model_terlayani": "MiniMaxAI/MiniMax-M2.7",
+      "usage": {
+        "completion_tokens": 245,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 181,
+        "total_tokens": 426
+      },
+      "percobaan_ke": 1,
+      "jumlah_kata_balasan": 158,
+      "jumlah_karakter_balasan": 1056,
+      "skor": {
+        "kecepatan": 3,
+        "nada": 5,
+        "solusi": 5,
+        "siap_kirim": 2,
+        "total": 15,
+        "alasan": "Prosedur benar dan ongkir ditanggung, tapi blok <think> ikut terkirim."
+      },
+      "skor_total": 15,
+      "jumlah_kata_terlihat_pelanggan": 68,
+      "ada_blok_think_bocor": true
+    },
+    {
+      "model": "MiniMax",
+      "keluhan_id": "K3",
+      "judul_keluhan": "Minta diskon",
+      "balasan": "<think>Pelanggan setia yang sudah 5 kali belanja dan mau beli 3 kaos sekaligus. Saya perlu balas dengan ramah tapi tetap jujur. Kebijakan toko tidak disebutkan ada program diskon khusus, jadi saya perlu sampaikan dengan sopan bahwa saat ini belum ada program diskon, tapi tetap apresiasi kesetiaan mereka.\n</think>\n\nHalo! Terima kasih banget udah percaya dan loyal sama Toko Ceria 🙏\n\nUntuk saat ini kami belum ada program diskon khusus ya, tapi saya really appreciate kesetiaan kamu! 🙏\n\nTapi tenang, harga kaos di sini udah pasti terbaik kok. Kalau beli 3 kaos = **Rp267.000** (3 x Rp89.000). \n\nMau saya bantu proses ordernya? Kaosnya mau ukuran apa aja dan untuk siapa? Kirim lewat JNE atau J&T? Bebas tanya lagi ya! 😊",
+      "waktu_detik": 32.9,
+      "model_terlayani": "MiniMaxAI/MiniMax-M2.7",
+      "usage": {
+        "completion_tokens": 173,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 185,
+        "total_tokens": 358
+      },
+      "percobaan_ke": 1,
+      "jumlah_kata_balasan": 119,
+      "jumlah_karakter_balasan": 719,
+      "skor": {
+        "kecepatan": 2,
+        "nada": 4,
+        "solusi": 4,
+        "siap_kirim": 2,
+        "total": 12,
+        "alasan": "Jujur menolak diskon (benar, toko tak punya program), tapi campur bahasa Inggris dan blok <think> bocor."
+      },
+      "skor_total": 12,
+      "jumlah_kata_terlihat_pelanggan": 71,
+      "ada_blok_think_bocor": true
+    },
+    {
+      "model": "MiniMax",
+      "keluhan_id": "K4",
+      "judul_keluhan": "Barang rusak saat sampai",
+      "balasan": "<think>Pelanggan mengeluh bahwa kemeja yang baru dibeli sudah rusak/jahitan lepas di bagian ketiak. Ini termasuk cacat produksi, jadi termasuk dalam kebijakan retur tukar ukuran atau retur barang rusak/cacat yang bisa dilakukan maksimal 7 hari sejak barang diterima.\n\nSaya perlu:\n1. Minta maaf atas ketidaknyamanannya\n2. Berikan solusi (retur/penukaran)\n3. Jelaskan syarat retur (barang belum dipakai, label masih terpasang)\n4. Minta foto bukti kerusakan\n5. Berikan langkah selanjutnya\n\nIngat: Tidak pakai placeholder, bahasa Indonesia yang ramah, singkat tapi jelas, langsung solusi.\n</think>\n\nAstaga, maaf banget ya Kak atas ketidaknyamanannya 😔 Jahitan lepas di bagian ketiak itu jelas cacat produksi, jadi itu tanggung jawab kami.\n\nIni solusinya:\n\n**Retur/ tukar barang** — barang belum dipakai dan label masih terpasang kan? Kalau iya, silakan kirim foto bukti rusaknya ke sini ya. Nanti kami proses快点 untuk tukar dengan kemeja baru atau refund.\n\nBoleh infokan:\n- Kakak order via apa (Shopee/Tokped/langsat)?\n- Nomor ordernya?\n\nKami langsung handle ini biar cepat. Maaf lagi atas kejadiannya 🙏",
+      "waktu_detik": 49.9,
+      "model_terlayani": "MiniMaxAI/MiniMax-M2.7",
+      "usage": {
+        "completion_tokens": 266,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 187,
+        "total_tokens": 453
+      },
+      "percobaan_ke": 1,
+      "jumlah_kata_balasan": 159,
+      "jumlah_karakter_balasan": 1098,
+      "skor": {
+        "kecepatan": 1,
+        "nada": 4,
+        "solusi": 4,
+        "siap_kirim": 1,
+        "total": 10,
+        "alasan": "Solusi retur benar, tapi ada 'proses快点' dan 'Shopee/Tokped/langsat' plus blok <think>."
+      },
+      "skor_total": 10,
+      "jumlah_kata_terlihat_pelanggan": 78,
+      "ada_blok_think_bocor": true
+    },
+    {
+      "model": "MiniMax",
+      "keluhan_id": "K5",
+      "judul_keluhan": "Tanya stok",
+      "balasan": "<think>Pelanggan menanyakan ketersediaan kemeja hitam ukuran S. Saya perlu merespons dengan ramah, singkat, dan langsung memberi solusi. Saya adalah admin toko dan tidak memiliki akses real-time ke stok barang, jadi saya perlu memeriksa atau menginfokan sesuai kondisi sebenarnya. Karena saya tidak bisa cek stok secara real-time, saya akan bilang bahwa saya akan cek dulu stoknya dan akan kabaritakan. Tapi sebenarnya tugas saya adalah menjawab sebagai admin - saya tidak tahu persis stok hari ini. Jadi saya akan bilang saya akan cek dulu dan infokan.\n\nTapi kalau mau lebih professional, sebaiknya cek dulu dan kasih info. Karena ini simulasi, saya akan menjawab seolah-olah saya sudah cek stok. \n\nSaya tidak punya data pasti soal stok yang sebenarnya, jadi cara paling masuk akal adalah mengatakan saya akan memeriksa terlebih dahulu dan segera memberi tahu pelanggan setelah mengecek inventaris. Ini tetap terdengar profesional dan ramah.\n</think>\n\nHalo! Terima kasih sudah tanya 😊\n\nSaya cek dulu ya stok kemeja hitam ukuran S-nya. Nanti saya kabari lagi paling lambat 1x24 jam, ya!\n\nKalau memang tersedia, boleh langsung diorder 2 pcs. Kemeja Rp149.000/pcs, bisa kirim via JNE atau J&T, dan bayarnya bisa transfer bank atau QRIS.\n\nDitunggu kabarnya ya! 🙏",
+      "waktu_detik": 68.1,
+      "model_terlayani": "MiniMaxAI/MiniMax-M2.7",
+      "usage": {
+        "completion_tokens": 265,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "prompt_tokens": 179,
+        "total_tokens": 444
+      },
+      "percobaan_ke": 1,
+      "jumlah_kata_balasan": 193,
+      "jumlah_karakter_balasan": 1259,
+      "skor": {
+        "kecepatan": 1,
+        "nada": 5,
+        "solusi": 3,
+        "siap_kirim": 2,
+        "total": 11,
+        "alasan": "Jujur bilang cek dulu, tapi pelanggan disuruh tunggu 1x24 jam dan blok <think> bocor."
+      },
+      "skor_total": 11,
+      "jumlah_kata_terlihat_pelanggan": 51,
+      "ada_blok_think_bocor": true
+    },
+    {
+      "model": "GLM",
+      "keluhan_id": "K1",
+      "judul_keluhan": "Barang belum sampai",
+      "balasan": "Halo kak, mohon maaf banget ya atas kendalanya 🙏 Boleh tolong kirim nomor pesanan dan nomor resinya, kak? Begitu diterima, langsung kami follow up ke ekspedisinya hari ini juga dan kami prioritaskan supaya paketnya sampai sebelum acara kakak Sabtu. Terima kasih sudah lapor, kak 🙏",
+      "waktu_detik": 16.9,
+      "model_terlayani": "zai-org/GLM-5.3-Flash",
+      "usage": {
+        "completion_tokens": 875,
+        "completion_tokens_details": {
+          "reasoning_tokens": 774
+        },
+        "prompt_tokens": 233,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "created_cache_tokens": 0
+        },
+        "total_tokens": 1108
+      },
+      "percobaan_ke": 2,
+      "jumlah_kata_balasan": 45,
+      "jumlah_karakter_balasan": 280,
+      "skor": {
+        "kecepatan": 3,
+        "nada": 5,
+        "solusi": 3,
+        "siap_kirim": 4,
+        "total": 15,
+        "alasan": "Sangat ramah; minta resi benar, tapi janji 'diprioritaskan sampai sebelum Sabtu' tanpa dasar."
+      },
+      "skor_total": 15,
+      "jumlah_kata_terlihat_pelanggan": 45,
+      "ada_blok_think_bocor": false
+    },
+    {
+      "model": "GLM",
+      "keluhan_id": "K2",
+      "judul_keluhan": "Salah ukuran",
+      "balasan": "Halo kak, mohon maaf banget ya ada kekeliruan pengiriman 😔 Tenang, kakak bisa tukar ke ukuran M. Caranya begini:\n\n1. Pastikan kaosnya belum dipakai dan label masih terpasang ya kak.\n2. Kirim foto kaos beserta nomor pesanan ke chat ini.\n3. Setelah kami konfirmasi, kakak kirim balik kaosnya ke alamat toko. Karena ini salah kirim dari kami, ongkir tukar kami tanggung ya kak.\n4. Begitu barang sampai dan sesuai, ukuran M langsung kami kirim.\n\nSekalian info ya kak, kaosnya sudah diterima berapa hari? Selama masih dalam 7 hari sejak barang diterima, aman untuk ditukar 😊",
+      "waktu_detik": 18.8,
+      "model_terlayani": "zai-org/GLM-5.3-Flash",
+      "usage": {
+        "completion_tokens": 657,
+        "completion_tokens_details": {
+          "reasoning_tokens": 470
+        },
+        "prompt_tokens": 225,
+        "total_tokens": 882
+      },
+      "percobaan_ke": 2,
+      "jumlah_kata_balasan": 95,
+      "jumlah_karakter_balasan": 569,
+      "skor": {
+        "kecepatan": 3,
+        "nada": 5,
+        "solusi": 5,
+        "siap_kirim": 5,
+        "total": 18,
+        "alasan": "Langkah tukar bernomor, jelas, ongkir ditanggung, ingatkan batas 7 hari."
+      },
+      "skor_total": 18,
+      "jumlah_kata_terlihat_pelanggan": 95,
+      "ada_blok_think_bocor": false
+    },
+    {
+      "model": "GLM",
+      "keluhan_id": "K3",
+      "judul_keluhan": "Minta diskon",
+      "balasan": "Halo Kak, terima kasih banyak sudah setia 5 kali belanja di Toko Ceria! 🙏\n\nBoleh banget, Kak. Khusus pembelian 3 kaos sekaligus, kami kasih harga bundel Rp250.000 (hemat Rp17.000). Kakak mau ukuran dan warna apa? Nanti langsung kami proses dan kirim via JNE atau J&T ya. 😊",
+      "waktu_detik": 9.5,
+      "model_terlayani": "zai-org/GLM-5.3-Flash",
+      "usage": {
+        "completion_tokens": 574,
+        "completion_tokens_details": {
+          "reasoning_tokens": 473
+        },
+        "prompt_tokens": 234,
+        "total_tokens": 808
+      },
+      "percobaan_ke": 1,
+      "jumlah_kata_balasan": 47,
+      "jumlah_karakter_balasan": 272,
+      "skor": {
+        "kecepatan": 4,
+        "nada": 5,
+        "solusi": 2,
+        "siap_kirim": 3,
+        "total": 14,
+        "alasan": "Ramah, tapi diskon Rp250.000 yang sama persis dengan DeepSeek — juga karangan."
+      },
+      "skor_total": 14,
+      "jumlah_kata_terlihat_pelanggan": 47,
+      "ada_blok_think_bocor": false
+    },
+    {
+      "model": "GLM",
+      "keluhan_id": "K4",
+      "judul_keluhan": "Barang rusak saat sampai",
+      "balasan": "Halo kak, mohon maaf banget ya atas ketidaknyamanannya 🙏 Kondisi jahitan lepas seperti itu termasuk produk cacat, dan kami siap bertanggung jawab penuh.\n\nKakak masih dalam masa retur (maks. 7 hari sejak barang diterima), jadi langsung aja ya:\n\n1. Kirim foto/video bagian jahitan yang lepas ke chat ini\n2. Pilih mau tukar unit baru atau refund\n3. Barang dikembalikan dalam kondisi belum dipakai dengan label masih terpasang\n\nSetelah fotonya kami terima dan verifikasi, prosesnya langsung kami lanjutkan. Mau tukar baru atau refund, kak?",
+      "waktu_detik": 23.3,
+      "model_terlayani": "zai-org/GLM-5.3-Flash",
+      "usage": {
+        "completion_tokens": 734,
+        "completion_tokens_details": {
+          "reasoning_tokens": 564
+        },
+        "prompt_tokens": 234,
+        "total_tokens": 968
+      },
+      "percobaan_ke": 2,
+      "jumlah_kata_balasan": 83,
+      "jumlah_karakter_balasan": 535,
+      "skor": {
+        "kecepatan": 3,
+        "nada": 5,
+        "solusi": 5,
+        "siap_kirim": 5,
+        "total": 18,
+        "alasan": "Akui cacat, tawar tukar atau refund, minta foto/video bukti."
+      },
+      "skor_total": 18,
+      "jumlah_kata_terlihat_pelanggan": 83,
+      "ada_blok_think_bocor": false
+    },
+    {
+      "model": "GLM",
+      "keluhan_id": "K5",
+      "judul_keluhan": "Tanya stok",
+      "balasan": "Halo Kak! 😊 Kemeja hitam ukuran S ready kak, aman untuk 2 pcs.\n\nRincian pesanan:\n• 2 kemeja hitam (S) × Rp149.000 = Rp298.000\n• Ongkir via JNE/J&T menyesuaikan alamat tujuan\n\nPembayaran bisa transfer bank atau QRIS. Kalau mau lanjut order, mohon kirim datanya ya Kak:\n1. Nama penerima\n2. Alamat lengkap + no. HP\n3. Pilihan kurir: JNE atau J&T\n\nNanti langsung saya proses dan kirimkan detail pembayarannya ya Kak. Terima kasih! 🙏",
+      "waktu_detik": 23.3,
+      "model_terlayani": "zai-org/GLM-5.3-Flash",
+      "usage": {
+        "completion_tokens": 1953,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1790
+        },
+        "prompt_tokens": 223,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "created_cache_tokens": 0
+        },
+        "total_tokens": 2176
+      },
+      "percobaan_ke": 1,
+      "jumlah_kata_balasan": 74,
+      "jumlah_karakter_balasan": 428,
+      "skor": {
+        "kecepatan": 3,
+        "nada": 5,
+        "solusi": 2,
+        "siap_kirim": 3,
+        "total": 13,
+        "alasan": "Rapi dan lengkap, tapi klaim stok 'ready' tanpa mengecek."
+      },
+      "skor_total": 13,
+      "jumlah_kata_terlihat_pelanggan": 74,
+      "ada_blok_think_bocor": false
+    }
+  ],
+  "catatan_glm_ulang": "GLM diuji ulang 2 Desember 2026 dengan max_tokens 2000 karena pada uji pertama (max_tokens 500) seluruh token habis untuk reasoning sehingga balasan kosong atau terpotong di tengah kata.",
+  "ringkasan": {
+    "DeepSeek": {
+      "balasan_berhasil": 5,
+      "rata_waktu_detik": 2.1,
+      "waktu_min_detik": 1.8,
+      "waktu_max_detik": 2.3,
+      "rata_kata_balasan_mentah": 72.6,
+      "rata_kata_terlihat_pelanggan": 72.6,
+      "skor_total": 84,
+      "skor_rata_per_keluhan": 16.8,
+      "skor_per_dimensi": {
+        "kecepatan": 25,
+        "nada": 23,
+        "solusi": 17,
+        "siap_kirim": 19
+      }
+    },
+    "GLM": {
+      "balasan_berhasil": 5,
+      "rata_waktu_detik": 18.4,
+      "waktu_min_detik": 9.5,
+      "waktu_max_detik": 23.3,
+      "rata_kata_balasan_mentah": 68.8,
+      "rata_kata_terlihat_pelanggan": 68.8,
+      "skor_total": 78,
+      "skor_rata_per_keluhan": 15.6,
+      "skor_per_dimensi": {
+        "kecepatan": 16,
+        "nada": 25,
+        "solusi": 17,
+        "siap_kirim": 20
+      }
+    },
+    "MiniMax": {
+      "balasan_berhasil": 5,
+      "rata_waktu_detik": 38.4,
+      "waktu_min_detik": 19.3,
+      "waktu_max_detik": 68.1,
+      "rata_kata_balasan_mentah": 190.6,
+      "rata_kata_terlihat_pelanggan": 73.0,
+      "skor_total": 61,
+      "skor_rata_per_keluhan": 12.2,
+      "skor_per_dimensi": {
+        "kecepatan": 10,
+        "nada": 22,
+        "solusi": 20,
+        "siap_kirim": 9
+      }
+    }
+  },
+  "rubrik_skor": "Kecepatan dari waktu terukur (<8 dtk=5, 8-15=4, 15-25=3, 25-40=2, >40=1). Nada, solusi, dan siap-kirim dinilai 1-5 oleh penulis dengan membaca tiap balasan. Maks 20 per keluhan, maks 100 per model (5 keluhan)."
+}
