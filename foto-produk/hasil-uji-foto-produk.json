@@ -1,0 +1,11 @@
+{
+  "tanggal": "2026-12-01",
+  "base_px": [
+    1920,
+    1280
+  ],
+  "rembg_model_download_s": 31.5,
+  "rembg_infer_s": 5.5,
+  "rembg_produk_pct": 23.7,
+  "pillow_s": 2.6
+}
